@@ -73,6 +73,12 @@ and generalizes the audit Kim Morrison wrote for the TauCeti library.
 > the embedded traversal will be replaced by a single call to it. Until then, the embedded version
 > is the compatibility layer.
 
+## Lean toolchain
+
+This repository tracks every Lean release candidate and stable release; the current
+version is in [`lean-toolchain`](lean-toolchain). It is kept current by an AI agent, see
+[kim-em/toolchain-bumps](https://github.com/kim-em/toolchain-bumps).
+
 ## License
 
 Apache-2.0.
